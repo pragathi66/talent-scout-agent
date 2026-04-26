@@ -1,0 +1,12 @@
+Role: Senior AI Product Engineer
+Location: Bengaluru or remote India
+Experience: 5+ years
+Compensation: up to 65 LPA
+
+We are building an AI-powered recruiting agent that parses job descriptions, discovers matching candidates, generates personalized outreach, and ranks the shortlist by match quality and genuine candidate interest.
+
+Required skills: TypeScript, React, Node.js, Python, LLMs, agents, RAG, vector search, PostgreSQL, AWS.
+
+Nice to have: recruiting or HRTech experience, ranking systems, evaluation, strong product thinking, and comfort speaking directly with recruiters.
+
+The person should own full-stack product features, integrate AI workflows, design explainable scoring, and ship production-ready systems with a small team.

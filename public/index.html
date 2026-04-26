@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Talent Scout Agent</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Catalyst prototype</p>
+          <h1>Talent Scout Agent</h1>
+        </div>
+        <div class="topbar-actions">
+          <span class="status-pill" id="healthStatus">Checking engine</span>
+          <button class="ghost-button" id="exportButton" type="button" disabled>
+            <span class="button-icon" aria-hidden="true">JSON</span>
+            Export shortlist
+          </button>
+        </div>
+      </header>
+
+      <main class="workspace">
+        <section class="input-pane" aria-label="Job description and candidate input">
+          <div class="pane-heading">
+            <div>
+              <p class="eyebrow">Input</p>
+              <h2>Job description</h2>
+            </div>
+            <button class="ghost-button compact" id="sampleButton" type="button">
+              <span class="button-icon" aria-hidden="true">JD</span>
+              Load sample
+            </button>
+          </div>
+
+          <textarea id="jdInput" spellcheck="true"></textarea>
+
+          <div class="candidate-input-panel">
+            <div class="pane-heading compact-heading">
+              <div>
+                <p class="eyebrow">Candidate pool</p>
+                <h2>Bulk input</h2>
+              </div>
+              <div class="candidate-actions">
+                <label class="ghost-button compact file-button" for="candidateFile">
+                  <span class="button-icon" aria-hidden="true">CSV</span>
+                  Import
+                </label>
+                <input id="candidateFile" type="file" accept=".csv,.json,.txt" hidden />
+                <button class="ghost-button compact" id="candidateSampleButton" type="button">Example</button>
+                <button class="ghost-button compact" id="clearCandidatesButton" type="button">Use built-in</button>
+              </div>
+            </div>
+            <textarea id="candidateInput" spellcheck="false" placeholder="Paste candidates as CSV, JSON, or profile blocks. Leave empty to use the built-in sample pool."></textarea>
+          </div>
+
+          <div class="control-row">
+            <button class="primary-button" id="runButton" type="button">
+              <span class="button-icon" aria-hidden="true">AI</span>
+              Run agent
+            </button>
+            <span class="hint" id="inputHint">JD parsing, discovery, outreach, and ranking run locally.</span>
+          </div>
+
+          <div class="pipeline" aria-label="Agent pipeline">
+            <div class="stage is-active" data-stage="parse">
+              <span>1</span>
+              Parse JD
+            </div>
+            <div class="stage" data-stage="discover">
+              <span>2</span>
+              Discover
+            </div>
+            <div class="stage" data-stage="engage">
+              <span>3</span>
+              Engage
+            </div>
+            <div class="stage" data-stage="rank">
+              <span>4</span>
+              Rank
+            </div>
+          </div>
+        </section>
+
+        <section class="results-pane" aria-label="Ranked shortlist">
+          <div class="pane-heading">
+            <div>
+              <p class="eyebrow">Output</p>
+              <h2>Ranked shortlist</h2>
+            </div>
+            <div class="score-legend">
+              <span><i class="dot match"></i>Match</span>
+              <span><i class="dot interest"></i>Interest</span>
+            </div>
+          </div>
+
+          <div class="summary-band" id="summaryBand">
+            <p>Run the agent to generate a scored shortlist.</p>
+          </div>
+
+          <div class="parsed-panel" id="parsedPanel" hidden></div>
+          <div class="trace-panel" id="tracePanel" hidden></div>
+          <div class="candidate-list" id="candidateList"></div>
+        </section>
+
+        <aside class="detail-pane" aria-label="Candidate detail">
+          <div class="empty-state" id="emptyState">
+            <div class="empty-mark">O</div>
+            <h2>No candidate selected</h2>
+            <p>The top ranked profile will open here after analysis.</p>
+          </div>
+
+          <div id="candidateDetail" hidden></div>
+        </aside>
+      </main>
+    </div>
+
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>

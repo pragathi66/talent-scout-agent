@@ -1,0 +1,4 @@
+name,title,location,remote,experience,skills,industries,seniority,summary,availability,compensation,openness
+Priya Sharma,AI Product Engineer,Bengaluru India,true,6,"TypeScript; React; Node.js; Python; LLMs; RAG; PostgreSQL","AI; SaaS",senior,"Built AI workflows and recruiter-facing dashboards for a B2B SaaS team",2,52,86
+Kabir Menon,ML Engineer,Hyderabad India,true,5,"Python; LLMs; Vector Search; Evaluation; AWS","AI; Recruiting",mid,"Ships retrieval and scoring systems for candidate intelligence products",4,46,78
+Rhea Kapoor,Recruiting Automation Lead,Mumbai India,true,7,"Recruiting; Talent Mapping; Outreach; CRM; Analytics; Prompting","Recruiting; HRTech",senior,"Automated sourcing campaigns and recruiter workflows with AI tools",3,34,82

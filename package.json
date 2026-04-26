@@ -1,0 +1,20 @@
+{
+  "name": "talent-scout-agent",
+  "version": "1.0.0",
+  "description": "AI-powered talent scouting and engagement prototype for Catalyst.",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "recruiting",
+    "talent",
+    "agent",
+    "matching",
+    "engagement"
+  ],
+  "author": "Pragathi Nekkanti",
+  "license": "MIT"
+}
